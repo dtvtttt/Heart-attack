@@ -47,51 +47,29 @@
     body[data-lang="en"] .lang-sep,
     body[data-lang="vi"] .lang-sep { display: none !important; }
 
-    /* Clear EN vs VI visual distinction in Bilingual Mode (Color + Font + Size + Badge) */
+    /* Clear EN vs VI visual distinction in Bilingual Mode (Color + Upright Sans + Larger Readable Size) */
+    p.lang-en, p.lang-vi {
+      font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+      font-style: normal;
+      font-size: 16px;
+      line-height: 1.62;
+    }
     body[data-lang="both"] p.lang-en {
       color: #0f172a !important;
       font-weight: 500;
-      font-size: 14px !important;
-      line-height: 1.55;
-    }
-    body[data-lang="both"] p.lang-en::before {
-      content: "EN";
-      display: inline-block;
-      font-size: 9.5px;
-      font-weight: 800;
-      letter-spacing: 0.04em;
-      color: #1d4ed8;
-      background: #dbeafe;
-      padding: 1px 5px;
-      border-radius: 4px;
-      margin-right: 6px;
-      vertical-align: 1px;
-      font-style: normal;
+      font-size: 16px !important;
+      line-height: 1.62;
     }
     body[data-lang="both"] p.lang-vi {
       color: #0f766e !important;
-      font-family: Georgia, 'Times New Roman', serif;
-      font-style: italic;
-      font-size: 13.5px !important;
-      line-height: 1.55;
-      border-top: 1px dashed #cbd5e1;
-      padding-top: 7px;
-      margin-top: 7px !important;
-    }
-    body[data-lang="both"] p.lang-vi::before {
-      content: "VI";
-      display: inline-block;
-      font-family: 'Inter', -apple-system, sans-serif;
+      font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
       font-style: normal;
-      font-size: 9.5px;
-      font-weight: 800;
-      letter-spacing: 0.04em;
-      color: #0f766e;
-      background: #ccfbf1;
-      padding: 1px 5px;
-      border-radius: 4px;
-      margin-right: 6px;
-      vertical-align: 1px;
+      font-weight: 400;
+      font-size: 15.5px !important;
+      line-height: 1.62;
+      border-top: 1px dashed #cbd5e1;
+      padding-top: 8px;
+      margin-top: 8px !important;
     }
 
     /* Dark surface overrides (Hero, CPR Trainer, Footer) */
@@ -100,42 +78,30 @@
     body[data-lang="both"] .site-footer p.lang-en {
       color: #f8fafc !important;
     }
-    body[data-lang="both"] .hero p.lang-en::before,
-    body[data-lang="both"] .cpr-card p.lang-en::before,
-    body[data-lang="both"] .site-footer p.lang-en::before {
-      color: #bfdbfe;
-      background: rgba(59, 130, 246, 0.25);
-    }
     body[data-lang="both"] .hero p.lang-vi,
     body[data-lang="both"] .cpr-card p.lang-vi,
     body[data-lang="both"] .site-footer p.lang-vi {
       color: #99f6e4 !important;
       border-top-color: rgba(148, 163, 184, 0.28);
     }
-    body[data-lang="both"] .hero p.lang-vi::before,
-    body[data-lang="both"] .cpr-card p.lang-vi::before,
-    body[data-lang="both"] .site-footer p.lang-vi::before {
-      color: #5eead4;
-      background: rgba(20, 184, 166, 0.24);
-    }
 
     /* Quiz options & card titles bilingual distinction */
     body[data-lang="both"] .quiz-opt .lang-en {
       color: #0f172a;
       font-weight: 700;
-      font-size: 14px;
+      font-size: 15.5px;
     }
     body[data-lang="both"] .quiz-opt .lang-vi {
       color: #0f766e;
-      font-family: Georgia, 'Times New Roman', serif;
-      font-style: italic;
-      font-size: 13.5px;
-      margin-top: 3px;
+      font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+      font-style: normal;
+      font-size: 15px;
+      margin-top: 4px;
     }
     body[data-lang="both"] .action-card .lang-vi:not(p),
     body[data-lang="both"] .symptom-card .lang-vi:not(p) {
       color: #be123c;
-      font-size: 13.5px;
+      font-size: 15px;
       font-weight: 700;
     }
     body[data-lang="both"] .symptom-card.atypical .lang-vi:not(p) {
